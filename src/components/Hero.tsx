@@ -45,7 +45,7 @@ export default function Hero() {
           transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1], delay: 0.3 }}
           className="mt-8 inline-flex items-center gap-2 rounded-full border border-blue-200 bg-blue-50 px-8 py-3 text-base font-semibold text-blue-700 transition-all hover:border-blue-300 hover:bg-blue-100 hover:text-blue-800"
         >
-          View My Work
+          More About Me
           <ArrowDown className="h-4 w-4" />
         </motion.a>
       </motion.div>
